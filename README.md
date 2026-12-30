@@ -23,15 +23,9 @@
 
 1. 程序所在目录；
 2. 程序目录下的 `config` 子目录；
-3. 程序目录的父目录；
+3.  **【推荐】** 程序目录的父目录；
 4. 程序所在盘根的 `PEtools`、`software` 文件夹；
 5. 系统盘根的 `PEtools`、`software` 文件夹。
-
-推荐把 `pwsh-min` 放到：
-
-- **套装根目录**：多工具共享一份，各工具通过“父目录”自动命中；
-- 或单个工具的 **exe 同级目录**；
-- 或盘根 `PEtools` / `software` 目录。
 
 找不到 `pwsh-min` 时，工具会继续尝试系统 PowerShell（`WindowsPowerShell\v1.0\powershell.exe`）与 PATH 中的 `pwsh`；仍不可用则降级为原生 WMI 或无操作，部分依赖脚本的功能在 PE 下不可用。
 
